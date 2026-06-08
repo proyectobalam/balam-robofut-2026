@@ -32,7 +32,7 @@
 Adafruit_NeoPixel pixels(NUMPIXELS, PIN_NEOPIXEL, NEO_GRB + NEO_KHZ800);
 
 // ---------------------- Motores ----------------------
-Motor motorR  = Motor(L_IN1, L_IN2, PWM_MotorR, 1, STBY,  5000, 8, 1);
+Motor motorR  = Motor(L_IN1, L_IN2, PWM_MotorR, 1, STBY,  5000, 8, 5);
 Motor motorA1  = Motor(R_IN1, R_IN2, PWM_PaletaL, 1, STBY,  5000, 8, 2);
 
 Motor motorL = Motor(AUX1_IN1, AUX1_IN2, PWM_MotorL, 1, STBY, 5000, 8, 3);
